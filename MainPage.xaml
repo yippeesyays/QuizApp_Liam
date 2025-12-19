@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="QuizApp_Liam.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout BackgroundColor="Black" Spacing="50" Padding="20">
+            <Label 
+            Text="Animal Quiz" 
+            TextColor="Black" 
+            HorizontalOptions="Center" 
+            FontSize="50"/>
+            <VerticalStackLayout WidthRequest="600" HeightRequest="500" >
+                <Label 
+                    Text="What is the meaning of when for to the time to when for between?"
+                    TextColor="White"
+                    FontSize="30"
+                    Padding="5"
+                    HorizontalOptions="Center"/>
+                <Image 
+                    Source="tresuer_to_open.png"
+                    MaximumWidthRequest="500"
+                    MaximumHeightRequest="250"/>
+                <Grid BackgroundColor="black" WidthRequest="500" HeightRequest="150" ColumnSpacing="20" Padding="20">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+                    <Button BackgroundColor="white" Grid.Row="0" Grid.Column="0"  HeightRequest="50" Text="yes." TextColor="Black"  />
+                    <Button BackgroundColor="white" Grid.Row="1" Grid.Column="0"  HeightRequest="50" Text="no" TextColor="Black"  />
+                    <Button BackgroundColor="white" Grid.Row="0" Grid.Column="1" HeightRequest="50" Text="maybe" TextColor="Black"  />
+                    <Button BackgroundColor="white" Grid.Row="1" Grid.Column="1"  HeightRequest="50" Text="let me consider it" TextColor="Black"  />
+                </Grid>
+                
+
+            </VerticalStackLayout>
+            <Entry 
+                x:Name="question1"
+                Placeholder="Umm... please type in me(or not)"
+                PlaceholderColor="White"
+                WidthRequest="500"
+                HeightRequest="20"
+                
+                  />
+            <Button 
+                x:Name="PressMee"
+                Clicked="PressMee_Clicked"
+                Text="Press Me:D"
+                BackgroundColor="LightSkyBlue"
+                TextColor="White"
+                WidthRequest="200"
+                FontSize="30"
+                Margin="0,0,30,0"
+                
+                
+                />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
